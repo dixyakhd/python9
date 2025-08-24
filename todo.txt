@@ -1,0 +1,5 @@
+dance|done
+cook|not done
+sing|not done
+study|done
+eat|done

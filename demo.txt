@@ -1,0 +1,5 @@
+ram | M
+shyam | M
+gita | F
+hari | M
+gyan  | M
